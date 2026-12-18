@@ -1,5 +1,6 @@
- <h1 align="center">Hi 👋, I'm Yash</h1>
-<h3 align="center">A passionate backend and App developer from India</h3>
+
+<h1 align="center">Hi 👋, I'm Yash</h1>
+<h3 align="center">A Software Developer | Full-Stack Engineer | QA & Automation Enthusiast from India</h3>
 
 <table width="100%" style="table-layout: fixed;">
 <tr>
@@ -14,11 +15,12 @@
 </td>
 <td width="50%" valign="middle">
 
-- 🌱 I’m currently learning **System Design**
-- 🤝 I’m looking for help with **Spring Boot**
-- 👨‍💻 All of my projects are available at [My Portfolio](https://yash-protfolio-one-lac.vercel.app/)
-- 💬 Ask me about **Backend Development**
-- 📫 Reach me at [**yashrajput7182@gmail.com**](mailto:yashrajput7182@gmail.com)
+- 🌱 Focused on **Software Engineering, System Design, Scalable Applications & Backend Architecture**
+- 🤝 Open to collaborating on **Full-Stack Development, Quality Engineering & AI-Driven Automation**
+- 👨‍💻 Explore my work and projects at [My Portfolio](https://yash-protfolio-one-lac.vercel.app/)
+- 💬 Technical interests: **React, TypeScript, JavaScript, Python, Java, REST APIs & Backend Development**
+- 🧪 Experienced in **Manual Testing, API Testing, UI Automation, End-to-End Testing & AI-Driven Test Automation**
+- 📫 Get in touch: [**yashrajput7182@gmail.com**](mailto:yashrajput7182@gmail.com)
 
 </td>
 </tr>
