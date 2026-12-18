@@ -1,27 +1,24 @@
-
 <h1 align="center">Hi 👋, I'm Yash</h1>
 <h3 align="center">A Software Developer | Full-Stack Engineer | QA & Automation Enthusiast from India</h3>
 
-<table width="100%" style="table-layout: fixed;">
+<table width="100%">
 <tr>
-<td width="50%" align="center" valign="middle">
+<td width="45%" align="center" valign="middle">
 <img
   width="370"
-  height="220"
   alt="Coding animation"
   src="https://camo.githubusercontent.com/9598e31248e0d0f2f0067ae8cf24c68d2226621cdc3ee5303f930e4a3ea66ab4/68747470733a2f2f696d616765732e73717561726573706163652d63646e2e636f6d2f636f6e74656e742f76312f3537363966633430316236333162616231616464623261622f313534313538303631313632342d5445363451474b524a4738535741495553374e532f6b6531375a77644742546f6464493870446d34386b506f73776c7a6a53564d4d2d53784f703743563539425a772d7a505067646e346a557756634a45315a7657515578776b6d794578676c4e714770304976544a5a616d574c49327a76595748384b332d735f3479737a63703272795449304871544f6161556f68724938504936465879386339505774426c7141566c555335697a7064634958445a71445976707252715a32395077306f2f636f64696e672d667265616b2e676966"
-  style="display: block; max-width: 100%; height: auto;"
 />
 </td>
-<td width="50%" valign="middle">
-
-- 🌱 Focused on **Software Engineering, System Design, Scalable Applications & Backend Architecture**
-- 🤝 Open to collaborating on **Full-Stack Development, Quality Engineering & AI-Driven Automation**
-- 👨‍💻 Explore my work and projects at [My Portfolio](https://yash-protfolio-one-lac.vercel.app/)
-- 💬 Technical interests: **React, TypeScript, JavaScript, Python, Java, REST APIs & Backend Development**
-- 🧪 Experienced in **Manual Testing, API Testing, UI Automation, End-to-End Testing & AI-Driven Test Automation**
-- 📫 Get in touch: [**yashrajput7182@gmail.com**](mailto:yashrajput7182@gmail.com)
-
+<td width="55%" valign="middle">
+  <ul>
+    <li>🌱 Focused on <strong>Software Engineering, System Design, Scalable Applications &amp; Backend Architecture</strong></li>
+    <li>🤝 Open to collaborating on <strong>Full-Stack Development, Quality Engineering &amp; AI-Driven Automation</strong></li>
+    <li>👨‍💻 Explore my work and projects at <a href="https://yash-protfolio-one-lac.vercel.app/">My Portfolio</a></li>
+    <li>💬 Technical interests: <strong>React, TypeScript, JavaScript, Python, Java, REST APIs &amp; Backend Development</strong></li>
+    <li>🧪 Experienced in <strong>Manual Testing, API Testing, UI Automation, End-to-End Testing &amp; AI-Driven Test Automation</strong></li>
+    <li>📫 Get in touch: <a href="mailto:yashrajput7182@gmail.com"><strong>yashrajput7182@gmail.com</strong></a></li>
+  </ul>
 </td>
 </tr>
 </table>
